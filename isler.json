@@ -1,24 +1,5 @@
 [
  {
-  "id": "au-logo-acilisi",
-  "title": "AU logo açılışı",
-  "category": "motion",
-  "project": "Kişisel",
-  "description": "",
-  "tags": [
-   "logo",
-   "2026"
-  ],
-  "date": "2026-12-27",
-  "type": "video",
-  "file": "isler/au-logo-acilisi-261227183804.mp4",
-  "width": 1920,
-  "height": 1080,
-  "duration": 8.0,
-  "poster": "isler/au-logo-acilisi-261227183804.jpg",
-  "featured": 2
- },
- {
   "id": "tarladan-sofraya",
   "title": "Tarladan Sofraya",
   "category": "video",
