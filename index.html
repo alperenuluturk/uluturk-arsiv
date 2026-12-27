@@ -215,8 +215,10 @@ function draw(){
 }
 let first=true;
 const V=$('vid'),AX=$('amb').getContext('2d');
+// Anasayfa adreste ek olmadan görünür (…/uluturk-arsiv/); eski #anasayfa bağlantıları da açılır.
+const yalin=()=>location.pathname+location.search;
 // Eski #video ve #motion bağlantıları birleşik kategoriye gider.
-function route1(){if(/^#(video|motion)$/.test(location.hash))history.replaceState(null,'','#motion-video');const h=location.hash.slice(1),v=h.startsWith('is-')&&isler.find(x=>x.id===h.slice(3)),play=tap;let top=null;tap=false;
+function route1(){if(/^#(video|motion)$/.test(location.hash))history.replaceState(null,'','#motion-video');if(location.hash==='#anasayfa')history.replaceState(null,'',yalin());const h=location.hash.slice(1),v=h.startsWith('is-')&&isler.find(x=>x.id===h.slice(3)),play=tap;let top=null;tap=false;
   if(h.startsWith('is-')&&!ready){$('home').hidden=true;$('list').hidden=true;return}
   if(v){if(!open){kept=scrollY;if(first)cur='all'}if(open!==v.id){open=lastId=v.id;const P=$('pic');V.hidden=still(v);P.hidden=!still(v);if(still(v)){V.pause();V.removeAttribute('src');P.src=blob(v.file);P.alt=v.title}else{V.poster=blob(v.poster);V.src=blob(v.file);P.removeAttribute('src');if(play)V.play().catch(()=>{})}
       AX.clearRect(0,0,32,32);const i=new Image();i.onload=()=>AX.drawImage(i,0,0,32,32);i.src=blob(v.poster);
@@ -239,6 +241,7 @@ $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.
   if(a.length){$('iletisim').hidden=false;$('iletisim').querySelector('ul').append(...a);$('sosyal').hidden=false;$('sosyal').append(...a.map(x=>x.cloneNode(true)))}}
 $('copy').onclick=async()=>{const u=new URL('p/'+open+'/',location.href.split('#')[0]).href;try{await navigator.clipboard.writeText(u);$('say').textContent='Bağlantı kopyalandı.'}catch{$('say').textContent=u}};
 addEventListener('hashchange',route);
+addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!e.target.closest?.('a[href="#anasayfa"]'))return;e.preventDefault();if(location.hash){history.pushState(null,'',yalin());route()}else{$('nav').classList.remove('on');$('menu').setAttribute('aria-expanded','false');scrollTo(0,0)}});
 route1();
 fetch('isler.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{isler=a.filter(v=>/^[\w-]+$/.test(v.id)).sort((x,y)=>String(y.date).localeCompare(String(x.date)));ready=true;route1()}).catch(()=>{bad=ready=true;route1()});
 }
