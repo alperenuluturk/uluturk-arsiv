@@ -251,5 +251,10 @@ route1();
 fetch('isler.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{isler=a.filter(v=>/^[\w-]+$/.test(v.id)).sort((x,y)=>String(y.date).localeCompare(String(x.date)));ready=true;route1()}).catch(()=>{bad=ready=true;route1()});
 }
 </script>
+<script>
+// Ziyaret sayacı: günde bir kez, yalnızca önceki ziyaret tarihini gönderir. Kimlik tutulmaz.
+if(!navigator.webdriver)try{const k='sonZiyaret',s=localStorage[k]||'',g=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).format();
+if(s!==g)fetch('https://arsiv-istatistik.istatistik.workers.dev/z',{method:'POST',body:s,keepalive:true}).then(r=>r.ok?r.text():'').then(d=>{if(d)localStorage[k]=d}).catch(()=>{})}catch{}
+</script>
 </body>
 </html>
