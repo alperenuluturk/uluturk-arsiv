@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ALPEREN ULUTÜRK | Creative Portfolio</title>
+<title>ALPEREN ULUTÜRK | Creative Archive</title>
 <meta name="description" content="Alperen Ulutürk – Videografiker ve Sosyal Medya Uzmanı. Video prodüksiyon, motion graphics ve grafik tasarım çalışmaları.">
 <meta name="author" content="Alperen Ulutürk">
 <link rel="canonical" href="https://alperenuluturk.github.io/uluturk-arsiv/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="ALPEREN ULUTÜRK">
-<meta property="og:title" content="ALPEREN ULUTÜRK | Creative Portfolio">
+<meta property="og:title" content="ALPEREN ULUTÜRK | Creative Archive">
 <meta property="og:description" content="Alperen Ulutürk – Videografiker ve Sosyal Medya Uzmanı. Video prodüksiyon, motion graphics ve grafik tasarım çalışmaları.">
 <meta property="og:url" content="https://alperenuluturk.github.io/uluturk-arsiv/">
 <meta property="og:image" content="https://alperenuluturk.github.io/uluturk-arsiv/au-paylasim-v2.jpg">
@@ -20,7 +20,7 @@
 <meta property="og:image:height" content="1200">
 <meta property="og:image:alt" content="AU monogramı, Alperen Ulutürk">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="ALPEREN ULUTÜRK | Creative Portfolio">
+<meta name="twitter:title" content="ALPEREN ULUTÜRK | Creative Archive">
 <meta name="twitter:description" content="Alperen Ulutürk – Videografiker ve Sosyal Medya Uzmanı. Video prodüksiyon, motion graphics ve grafik tasarım çalışmaları.">
 <meta name="twitter:image" content="https://alperenuluturk.github.io/uluturk-arsiv/au-paylasim-v2.jpg">
 <meta name="twitter:image:alt" content="AU monogramı, Alperen Ulutürk">
@@ -166,7 +166,7 @@ new IntersectionObserver(e=>H.classList.toggle('dur',!e.at(-1).isIntersecting)).
 <section id="more" aria-labelledby="moreb"><h2 id="moreb">Diğer Çalışmalar</h2><div class="grid"></div></section>
 </article></div>
 </main>
-<footer><div class="in"><div><b>ALPEREN ULUTÜRK</b>Creative Portfolio</div><ul><li><a href="#anasayfa">Anasayfa</a></li><li><a href="#motion-video">Motion Graphics / Videolar</a></li><li><a href="#tasarim">Grafik Tasarım</a></li></ul><ul id="sosyal" hidden></ul><small>© ALPEREN ULUTÜRK</small></div></footer>
+<footer><div class="in"><div><b>ALPEREN ULUTÜRK</b>Creative Archive</div><ul><li><a href="#anasayfa">Anasayfa</a></li><li><a href="#motion-video">Motion Graphics / Videolar</a></li><li><a href="#tasarim">Grafik Tasarım</a></li></ul><ul id="sosyal" hidden></ul><small>© ALPEREN ULUTÜRK</small></div></footer>
 <noscript><p class="in">Çalışmaları görmek için tarayıcında JavaScript'i açman gerekiyor.</p></noscript>
 <script>
 {
@@ -233,7 +233,7 @@ function route1(){if(/^#(video|motion)$/.test(location.hash))history.replaceStat
   else{const was=cur,from=open;if(open){V.pause();V.removeAttribute('src');V.load()}open=null;cur=Object.keys(VIEW).find(k=>VIEW[k][0]===h)||'home';if(from)top=cur===was?kept:0;else if(cur!==was)top=0}
   if(ready)first=false;
   $('dpage').hidden=!open;$('home').hidden=!!open||cur!=='home';$('list').hidden=!!open||cur==='home';$('nav').classList.remove('on');$('menu').setAttribute('aria-expanded','false');
-  document.title=(v?v.title+' | ALPEREN ULUTÜRK':cur==='home'?'ALPEREN ULUTÜRK | Creative Portfolio':VIEW[cur][1]+' | ALPEREN ULUTÜRK');draw();if(top!==null){scrollTo(0,top);const b=open?$('dt'):cur==='home'?$('icerik'):$('lt');if(b.tagName==='H1')b.tabIndex=-1;b.focus({preventScroll:true})}}
+  document.title=(v?v.title+' | ALPEREN ULUTÜRK':cur==='home'?'ALPEREN ULUTÜRK | Creative Archive':VIEW[cur][1]+' | ALPEREN ULUTÜRK');draw();if(top!==null){scrollTo(0,top);const b=open?$('dt'):cur==='home'?$('icerik'):$('lt');if(b.tagName==='H1')b.tabIndex=-1;b.focus({preventScroll:true})}}
 function route(){if(calm.matches||!hov.matches||!document.startViewTransition||!ready||document.hidden||location.hash.startsWith('#is-')===!!open){route1();return}
   const t=document.startViewTransition(()=>{route1();const c=lastId&&!open&&document.querySelector(`${cur==='home'?'#rows':'#out'} [data-id="${CSS.escape(lastId)}"] .shot`);if(c)c.style.viewTransitionName='is'});
   t.ready.catch(()=>{});t.finished.catch(()=>{}).finally(()=>document.querySelectorAll('.shot').forEach(x=>x.style.viewTransitionName=''))}
