@@ -16,5 +16,23 @@
   "height": 1080,
   "duration": 8.0,
   "poster": "isler/au-logo-acilisi-261227183804.jpg"
+ },
+ {
+  "id": "tarladan-sofraya",
+  "title": "Tarladan Sofraya",
+  "category": "video",
+  "project": "Halk Pazarı",
+  "description": "",
+  "tags": [
+   "Halk Pazarı",
+   "2026"
+  ],
+  "date": "2026-12-27T18:52:53",
+  "type": "video",
+  "file": "isler/tarladan-sofraya-261227185253.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 45.0,
+  "poster": "isler/tarladan-sofraya-261227185253.jpg"
  }
 ]
