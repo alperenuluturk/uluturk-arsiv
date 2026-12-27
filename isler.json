@@ -15,7 +15,8 @@
   "width": 1920,
   "height": 1080,
   "duration": 8.0,
-  "poster": "isler/au-logo-acilisi-261227183804.jpg"
+  "poster": "isler/au-logo-acilisi-261227183804.jpg",
+  "featured": 2
  },
  {
   "id": "tarladan-sofraya",
@@ -33,6 +34,7 @@
   "width": 1080,
   "height": 1920,
   "duration": 45.0,
-  "poster": "isler/tarladan-sofraya-261227185253.jpg"
+  "poster": "isler/tarladan-sofraya-261227185253.jpg",
+  "featured": 1
  }
 ]
