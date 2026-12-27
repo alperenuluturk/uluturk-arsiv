@@ -101,7 +101,7 @@ footer b{display:block;color:var(--ink);font-weight:750;letter-spacing:.03em}foo
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header><div class="in"><a class="brand" href="#anasayfa" aria-label="Alperen Ulutürk, anasayfa"><img src="amblem-k.webp" alt="" width="192" height="124"><span>ALPEREN <strong>ULUTÜRK</strong></span></a>
 <button class="btn" id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
-<nav id="nav" aria-label="Ana menü"><a href="#anasayfa">Anasayfa</a><a href="#video" class="k-video">Videolar</a><a href="#motion" class="k-motion">Motion Graphics</a><a href="#tasarim" class="k-design">Grafik Tasarım</a></nav></div></header>
+<nav id="nav" aria-label="Ana menü"><a href="#anasayfa">Anasayfa</a><a href="#motion-video" class="k-motion">Motion Graphics / Videolar</a><a href="#tasarim" class="k-design">Grafik Tasarım</a></nav></div></header>
 <main id="icerik" tabindex="-1">
 <div id="home">
 <section class="hero" aria-label="Alperen Ulutürk, Creative Portfolio">
@@ -114,7 +114,7 @@ footer b{display:block;color:var(--ink);font-weight:750;letter-spacing:.03em}foo
 <div><p class="ad">Alperen Ulutürk</p><h2 id="ben">Videografiker ve Sosyal Medya Uzmanı</h2>
 <p>Video prodüksiyon, motion graphics ve grafik tasarım alanlarında üretim yapan bir videografiker ve sosyal medya uzmanıyım. Görsel hikâye anlatımını yaratıcı fikirlerle birleştirerek markalar, kurumlar ve projeler için etkileyici dijital içerikler üretiyorum.</p>
 <!-- Kurum eklemek istersen buraya: <p>…</p> --></div>
-<ul class="yol"><li><a class="k-video" href="#video"><b>Videolar</b><span>Video prodüksiyon, reklam filmleri, tanıtım filmleri ve görsel hikâye anlatımı.</span></a></li><li><a class="k-motion" href="#motion"><b>Motion Graphics</b><span>Hareketli grafikler, 2D/3D animasyonlar ve yaratıcı görsel deneyimler.</span></a></li><li><a class="k-design" href="#tasarim"><b>Grafik Tasarım</b><span>Görsel iletişim, dijital tasarım, kurumsal grafikler ve yaratıcı tasarım çalışmaları.</span></a></li></ul>
+<ul class="yol"><li><a class="k-motion" href="#motion-video"><b>Motion Graphics / Videolar</b><span>Video prodüksiyon, reklam ve tanıtım filmleri, hareketli grafikler, 2D/3D animasyonlar ve görsel hikâye anlatımı.</span></a></li><li><a class="k-design" href="#tasarim"><b>Grafik Tasarım</b><span>Görsel iletişim, dijital tasarım, kurumsal grafikler ve yaratıcı tasarım çalışmaları.</span></a></li></ul>
 <div class="uz"><h3>Uzmanlık alanları</h3><ul><li>Video prodüksiyon</li><li>Görüntü yönetimi</li><li>Video kurgu</li><li>Motion Graphics</li><li>2D/3D animasyon</li><li>Grafik tasarım</li><li>Dijital içerik üretimi</li><li>Sosyal medya içerik stratejisi</li></ul></div>
 </section>
 <section class="in one" id="one" aria-labelledby="oneb"><div class="sh"><h2 id="oneb">Öne Çıkan Çalışmalar</h2><a class="lnk" href="#isler">Tüm Çalışmaları Gör</a></div><div class="rows" id="rows"></div></section>
@@ -128,7 +128,7 @@ footer b{display:block;color:var(--ink);font-weight:750;letter-spacing:.03em}foo
 <section id="more" aria-labelledby="moreb"><h2 id="moreb">Diğer Çalışmalar</h2><div class="grid"></div></section>
 </article></div>
 </main>
-<footer><div class="in"><div><b>ALPEREN ULUTÜRK</b>Creative Portfolio</div><ul><li><a href="#anasayfa">Anasayfa</a></li><li><a href="#video">Videolar</a></li><li><a href="#motion">Motion Graphics</a></li><li><a href="#tasarim">Grafik Tasarım</a></li></ul><ul id="sosyal" hidden></ul><small>© ALPEREN ULUTÜRK</small></div></footer>
+<footer><div class="in"><div><b>ALPEREN ULUTÜRK</b>Creative Portfolio</div><ul><li><a href="#anasayfa">Anasayfa</a></li><li><a href="#motion-video">Motion Graphics / Videolar</a></li><li><a href="#tasarim">Grafik Tasarım</a></li></ul><ul id="sosyal" hidden></ul><small>© ALPEREN ULUTÜRK</small></div></footer>
 <noscript><p class="in">Çalışmaları görmek için tarayıcında JavaScript'i açman gerekiyor.</p></noscript>
 <script>
 {
@@ -141,12 +141,12 @@ const ILETISIM={
   'Behance':''
 };
 const calm=matchMedia('(prefers-reduced-motion:reduce)'),hov=matchMedia('(hover:hover)');
-const $=i=>document.getElementById(i),CAT={video:'Video',motion:'Motion Graphics',design:'Grafik Tasarım',other:'Diğer'},VIEW={home:['anasayfa','Anasayfa',''],all:['isler','Tüm Çalışmalar','Video, motion graphics ve grafik tasarım çalışmalarının tamamı.'],video:['video','Videolar',"Video prodüksiyon, reklam filmleri, tanıtım filmleri ve görsel hikâye anlatımı."],motion:['motion','Motion Graphics',"Hareketli grafikler, 2D/3D animasyonlar ve yaratıcı görsel deneyimler."],design:['tasarim','Grafik Tasarım',"Görsel iletişim, dijital tasarım, kurumsal grafikler ve yaratıcı tasarım çalışmaları."]};
+const $=i=>document.getElementById(i),CAT={video:'Video',motion:'Motion Graphics',design:'Grafik Tasarım',other:'Diğer'},VIEW={home:['anasayfa','Anasayfa',''],all:['isler','Tüm Çalışmalar','Video, motion graphics ve grafik tasarım çalışmalarının tamamı.'],mv:['motion-video','Motion Graphics / Videolar','Video prodüksiyon, reklam ve tanıtım filmleri, hareketli grafikler, 2D/3D animasyonlar ve görsel hikâye anlatımı.'],design:['tasarim','Grafik Tasarım',"Görsel iletişim, dijital tasarım, kurumsal grafikler ve yaratıcı tasarım çalışmaları."]};
 let isler=[],bad=false,ready=false,open=null,lastId='',cur='home',q='',kept=0,tap=false;
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const low=s=>String(s??'').toLocaleLowerCase('tr'),clock=s=>{s=Math.max(0,Math.round(+s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const year=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleDateString('tr-TR',{month:'long',year:'numeric'})};
-const cat=v=>CAT[v.category]?v.category:'other',still=v=>v.type==='image',blob=p=>/^isler\/[\w.-]+$/.test(p||'')?p:'';
+const cat=v=>CAT[v.category]?v.category:'other',grp=v=>/^(video|motion)$/.test(cat(v))?'mv':cat(v),still=v=>v.type==='image',blob=p=>/^isler\/[\w.-]+$/.test(p||'')?p:'';
 const list=a=>a.filter(Boolean).join(' · ');
 const ar=v=>Math.min(1.91,Math.max(.5625,(+v.width||16)/(+v.height||9)));
 function shot(v){const s=el('span','shot k-'+cat(v)),src=blob(v.poster);if(src){const i=el('img');i.src=src;i.alt='';i.loading='lazy';s.append(i)}
@@ -170,19 +170,20 @@ function rows(a){const R=[];let r=[],n=0;for(const v of a){r.push(v);n+=ar(v);if
 const msg=()=>el('p','meta',bad?'Çalışmalar yüklenemedi. Sayfayı yenileyip tekrar dene.':'Yükleniyor…');
 let homeOf=null;
 function draw(){
-  const w=open&&isler.find(x=>x.id===open),on=w?cat(w):cur;
+  const w=open&&isler.find(x=>x.id===open),on=w?grp(w):cur;
   $('nav').querySelectorAll('a').forEach(a=>{const k=a.hash.slice(1);k===VIEW[on]?.[0]?a.setAttribute('aria-current',open?'true':'page'):a.removeAttribute('aria-current')});
   $('back').href='#'+VIEW[cur][0];$('back').textContent=cur==='home'?'← Anasayfaya dön':'← '+VIEW[cur][1]+' sayfasına dön';
-  if(open){const o=isler.filter(x=>x.id!==open),s=[...o.filter(x=>cat(x)===on),...o.filter(x=>cat(x)!==on)].slice(0,4);$('more').hidden=!s.length;$('more').querySelector('.grid').replaceChildren(...s.map(card));return}
+  if(open){const o=isler.filter(x=>x.id!==open),s=[...o.filter(x=>grp(x)===on),...o.filter(x=>grp(x)!==on)].slice(0,4);$('more').hidden=!s.length;$('more').querySelector('.grid').replaceChildren(...s.map(card));return}
   if(cur==='home'){if(homeOf!==isler||bad){homeOf=isler;$('rows').replaceChildren(...(isler.length?rows(picks()):[msg()]));$('one').hidden=ready&&!bad&&!isler.length}return}
-  $('lt').textContent=VIEW[cur][1];$('ld').textContent=VIEW[cur][2];
-  const r=isler.filter(v=>(cur==='all'||cat(v)===cur)&&(!q||low([v.title,v.project,v.description,CAT[cat(v)],...(v.tags||[])].join(' ')).includes(q)));
+  $('lt').textContent=VIEW[cur][1].replace(' /','\u00a0/');$('ld').textContent=VIEW[cur][2];
+  const r=isler.filter(v=>(cur==='all'||grp(v)===cur)&&(!q||low([v.title,v.project,v.description,CAT[cat(v)],...(v.tags||[])].join(' ')).includes(q)));
   if(r.length){const g=el('div','grid');g.append(...r.map(card));$('out').replaceChildren(g)}
   else $('out').replaceChildren(bad||!ready?msg():el('p','meta',q?VIEW[cur][1]+' içinde aramana uyan sonuç yok.':'Bu bölümün ilk çalışmaları çok yakında burada.'));
 }
 let first=true;
 const V=$('vid'),AX=$('amb').getContext('2d');
-function route1(){const h=location.hash.slice(1),v=h.startsWith('is-')&&isler.find(x=>x.id===h.slice(3)),play=tap;let top=null;tap=false;
+// Eski #video ve #motion bağlantıları birleşik kategoriye gider.
+function route1(){if(/^#(video|motion)$/.test(location.hash))history.replaceState(null,'','#motion-video');const h=location.hash.slice(1),v=h.startsWith('is-')&&isler.find(x=>x.id===h.slice(3)),play=tap;let top=null;tap=false;
   if(h.startsWith('is-')&&!ready){$('home').hidden=true;$('list').hidden=true;return}
   if(v){if(!open){kept=scrollY;if(first)cur='all'}if(open!==v.id){open=lastId=v.id;const P=$('pic');V.hidden=still(v);P.hidden=!still(v);if(still(v)){V.pause();V.removeAttribute('src');P.src=blob(v.file);P.alt=v.title}else{V.poster=blob(v.poster);V.src=blob(v.file);P.removeAttribute('src');if(play)V.play().catch(()=>{})}
       AX.clearRect(0,0,32,32);const i=new Image();i.onload=()=>AX.drawImage(i,0,0,32,32);i.src=blob(v.poster);
