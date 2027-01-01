@@ -35,5 +35,23 @@
   "height": 1920,
   "duration": 48.0,
   "poster": "isler/boykotlu-urunler-261227222731.jpg"
+ },
+ {
+  "id": "2026-boyle-gecti",
+  "title": "2026 Böyle Geçti",
+  "category": "motion",
+  "project": "ERTANSA A.Ş.",
+  "description": "",
+  "tags": [
+   "ERTANSA",
+   "2026"
+  ],
+  "date": "2027-01-01T13:44:55",
+  "type": "video",
+  "file": "isler/2026-boyle-gecti-270101134455.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 65.6,
+  "poster": "isler/2026-boyle-gecti-270101134455.jpg"
  }
 ]
